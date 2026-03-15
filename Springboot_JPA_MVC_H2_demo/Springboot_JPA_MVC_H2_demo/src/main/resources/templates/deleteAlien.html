@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2 th:text="${aid} + ' is deleted successfully'"></h2>
+<h3>Remaining Aliens</h3>
+
+<table border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+    </tr>
+
+    <tr th:each="alien : ${alien}">
+        <td th:text="${alien.aid}"></td>
+        <td th:text="${alien.aname}"></td>
+        <td th:text="${alien.tech}"></td>
+    </tr>
+
+</table>
+</body>
+</html>
